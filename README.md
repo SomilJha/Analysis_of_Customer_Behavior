@@ -110,7 +110,20 @@ support better decision-making and business strategy optimization.
 This project demonstrates the complete data analytics workflow from raw data to actionable insights. It highlights 
 skills in <b>Python, SQL, data visualization, and business analysis</b>.
 </p>
-<p align="center">
-  📧 connect.somiljha@gmail.com | 🔗 
-  <a href="https://www.linkedin.com/in/somil-jha-03572032b">LinkedIn</a>
+<hr>
+
+<h2>📬 Contact</h2>
+
+<p>
+  🔗 <b>LinkedIn:</b> 
+  <a href="https://www.linkedin.com/in/somil-jha-03572032b" target="_blank">
+    www.linkedin.com/in/somil-jha-03572032b
+  </a>
+</p>
+
+<p>
+  📧 <b>Email:</b> 
+  <a href="mailto:connect.somiljha@gmail.com">
+    connect.somiljha@gmail.com
+  </a>
 </p>
